@@ -1,0 +1,282 @@
+/* ===================================
+   ELEGANT PDF STYLES - Modern & Professional
+   =================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Times New Roman', Times, serif;
+    padding: 30px;
+    font-size: 10px;
+    color: #1f2937;
+    line-height: 1.1;
+}
+
+/* Page Layout */
+.pdf-page {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header Section */
+.header {
+    border-bottom: 3px solid var(--primary, #1e3a8a);
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+}
+
+.header-flex {
+    display: table;
+    width: 100%;
+}
+
+.header-left,
+.header-center,
+.header-right {
+    display: table-cell;
+    vertical-align: top;
+}
+
+.header-left {
+    width: 22%;
+    padding-right: 15px;
+}
+
+.header-center {
+    width: 38%;
+    text-align: center;
+    padding: 0 10px;
+}
+
+.header-right {
+    width: 40%;
+    text-align: right;
+    padding-left: 15px;
+}
+
+/* Logo */
+.logo {
+    max-width: 160px;
+    max-height: 80px;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+
+/* Company Name */
+.company-name {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #000;
+    margin: 8px 0;
+}
+
+/* Headings */
+h2 {
+    font-size: 22px;
+    margin-bottom: 8px;
+    color: #000;
+    font-weight: 700;
+}
+
+/* Date & Info */
+.fecha {
+    color: #000;
+    font-size: 10px;
+    margin: 4px 0;
+    font-weight: 700;
+}
+
+/* Company Info */
+.info-empresa {
+    font-size: 9.5px;
+    line-height: 1.3;
+    color: #000;
+    font-weight: 700;
+}
+
+.info-empresa p {
+    margin: 3px 0;
+}
+
+.info-empresa p:first-child {
+    font-weight: 700;
+    color: #000;
+    font-size: 10px;
+}
+
+/* Client Info Section */
+.cliente-info {
+    background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+    padding: 15px 18px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+    border-left: 4px solid var(--primary, #1e3a8a);
+}
+
+.cliente-row {
+    display: table;
+    width: 100%;
+    margin: 3px 0;
+}
+
+.cliente-col {
+    display: table-cell;
+    width: 50%;
+    padding: 3px 6px;
+    font-size: 10.5px;
+    color: #000;
+    font-weight: 700;
+}
+
+.cliente-label {
+    font-weight: 700;
+    color: #000;
+    margin-right: 6px;
+}
+
+/* Table Styles */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 0;
+}
+
+thead {
+    background: var(--primary, #1e3a8a);
+    color: white;
+}
+
+th {
+    padding: 8px 10px;
+    text-align: left;
+    font-weight: 700;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+    color: white;
+}
+
+th:nth-child(3),
+th:nth-child(4) {
+    text-align: right;
+}
+
+tbody tr:nth-child(odd) {
+    background: #f9fafb;
+}
+
+tbody tr:nth-child(even) {
+    background: white;
+}
+
+td {
+    padding: 5px 10px;
+    line-height: 1.1;
+    border-bottom: 1px solid var(--primary, #1e3a8a);
+    font-size: 10px;
+    color: #000;
+    font-weight: 700;
+}
+
+td:nth-child(3),
+td:nth-child(4) {
+    text-align: right;
+}
+
+/* Total Rows */
+.total-row {
+    background: #f0f9ff !important;
+    font-weight: 700;
+}
+
+.total-row td {
+    border-bottom: 1px solid var(--primary, #1e3a8a);
+    padding: 8px 10px;
+    font-size: 10.5px;
+    font-weight: 700;
+    color: #000;
+}
+
+.total-final {
+    background: #dbeafe !important;
+    border-top: 2px solid var(--primary, #1e3a8a);
+}
+
+.total-final td {
+    font-size: 12px;
+    padding: 10px;
+    font-weight: 700;
+    color: #000;
+    border-bottom: 2px solid var(--primary, #1e3a8a);
+}
+
+/* Footer - Fixed to bottom */
+.footer {
+    margin-top: auto;
+    text-align: center;
+    padding: 12px 20px;
+    border-top: 2px solid #e5e7eb;
+    font-size: 9px;
+    color: #6b7280;
+    background: white;
+}
+
+.footer p {
+    margin: 3px 0;
+    line-height: 1.2;
+    color: #000;
+    font-weight: 700;
+}
+
+.footer p:first-child {
+    font-weight: 700;
+    color: #000;
+    font-size: 10px;
+}
+
+/* Print Optimization */
+@media print {
+    body {
+        padding: 20px;
+        margin: 0;
+    }
+
+    .pdf-page {
+        page-break-after: always;
+        page-break-inside: avoid;
+        break-inside: avoid;
+    }
+
+    .pdf-page:last-of-type {
+        page-break-after: avoid;
+    }
+
+    thead {
+        background: var(--primary, #1e3a8a) !important;
+        color: white !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+    }
+
+    th {
+        background: var(--primary, #1e3a8a) !important;
+        color: white !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+    }
+
+    * {
+        box-shadow: none !important;
+    }
+}
+
+@page {
+    margin: 15mm;
+    size: Letter;
+}
